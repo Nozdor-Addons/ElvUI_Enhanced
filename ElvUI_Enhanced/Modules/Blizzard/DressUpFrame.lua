@@ -89,6 +89,8 @@ function mod:DressUpFrame()
 	DressUpFrame.ModelBackground:SetAllPoints(DressUpModel)
 	if classFileName == "DEMONHUNTER" then
 		DressUpFrame.ModelBackground:SetTexture("Interface\\DressUpFrame\\DressingRoomDemonHunter")
+	elseif classFileName == "MONK" then
+		DressUpFrame.ModelBackground:SetTexture("Interface\\DressUpFrame\\DressingRoomMonk")
 	else
 		DressUpFrame.ModelBackground:SetTexture("Interface\\AddOns\\ElvUI_Enhanced\\Media\\Textures\\backgrounds\\DressingRoom"..classFileName)
 	end

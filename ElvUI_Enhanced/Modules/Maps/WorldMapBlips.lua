@@ -17,7 +17,8 @@ local BLIP_TEX_COORDS = {
 	["MAGE"] = {0.875, 1, 0, 0.25},
 	["WARLOCK"] = {0, 0.125, 0.25, 0.5},
 	["DRUID"] = {0.25, 0.375, 0.25, 0.5},
-	["DEMONHUNTER"] = {0.375, 0.5, 0.25, 0.5}
+	["DEMONHUNTER"] = {0.375, 0.5, 0.25, 0.5},
+	["MONK"] = {0.125, 0.25, 0.25, 0.5}
 }
 
 local BLIP_RAID_Y_OFFSET = 0.5
