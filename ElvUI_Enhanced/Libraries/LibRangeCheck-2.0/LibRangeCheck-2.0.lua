@@ -196,6 +196,25 @@ HarmSpells["WARLOCK"] = {
     17877, -- ["Shadowburn"], -- 20 (Destructive Reach: 22, 24)
 }
 
+FriendSpells["DEMONHUNTER"] = {}
+HarmSpells["DEMONHUNTER"] = {
+    204157, -- ["Throw Glaive"], -- 30
+    371706, -- ["Consume"], -- Devourer
+    183752, -- ["Disrupt"], -- 10
+    162794, -- ["Chaos Strike"], -- 5
+}
+
+FriendSpells["MONK"] = {
+    116670, -- ["Vivify"], -- 40
+    116841, -- ["Tiger's Lust"], -- 20
+}
+HarmSpells["MONK"] = {
+    117952, -- ["Crackling Jade Lightning"], -- 30
+    115546, -- ["Provoke"], -- 30
+    115078, -- ["Paralysis"], -- 20
+    100780, -- ["Tiger Palm"], -- 5
+}
+
 -- Items [Special thanks to Maldivia for the nice list]
 
 local FriendItems  = {
